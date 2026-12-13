@@ -1,6 +1,6 @@
 # Candidate datasets that are being evaluated for the problem statement.
 
-| Sr No | Dataset Details | Link to the Dataset | Comments (Expert Assessment) |
+| Sr No | Dataset Details | Link to the Dataset | Comments |
 | :--- | :--- | :--- | :--- |
 | **1** | **Brain Tumor MRI Dataset (Masoud Nickparvar)**<br>• **Size:** 7,200 images (~165 MB)<br>• **Classes (4):** Glioma, Meningioma, Pituitary, No Tumor<br>• **Split:** Balanced (1,400 train / 400 test per class)<br>• **License:** CC BY 4.0 | [Kaggle Link](https://www.kaggle.com/datasets/masoudnickparvar/brain-tumor-mri-dataset) | **Top pick for the brief.** Combines Figshare, SARTAJ, and Br35H while removing duplicates, train/test overlap (data leakage), and mislabeled SARTAJ glioma scans. Perfectly balanced and compact enough to train lightweight CNNs (e.g., MobileNetV3, EfficientNet-Lite) on a laptop GPU or free Colab. Note: image dimensions vary, so resizing and black-margin cropping are essential. |
 | **2** | **Brain Tumor MRI Dataset (Mendeley Data — Hira et al.)**<br>• **Size:** 12,064 pre-processed T1-weighted CE-MRI images<br>• **Classes (4):** Glioma, Meningioma, Pituitary, No Tumor<br>• **Split:** 80% Train / 20% Test | [Mendeley Data Link](https://data.mendeley.com/datasets/zwr4ntf94j/1) | Great for higher training volume to help a compact CNN generalize better without heavy custom augmentation. Since the images are pre-processed, inspect a sample before training to verify there are no augmented duplicates leaking across the train/test split. |
