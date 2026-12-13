@@ -1,4 +1,4 @@
-# group_amber_DL_project
+# Group Amber DL Project
 This is the repository for the DL project that Group Amber is doing for its DL course
 
 # Task Description:
@@ -10,8 +10,7 @@ should efficiently identify tumor presence and type on limited hardware.
 A trained classifier that labels MRI images as no tumor or specific tumor
 types, with suitable evaluation metrics.
 
-# Dataset: Brain MRI Tumor (Kaggle) — https:
-//www.kaggle.com/datasets/navoneel/brain-mriimages-
-for-brain-tumor-detection
+# Dataset: Brain MRI Tumor (Kaggle):
+https://www.kaggle.com/datasets/navoneel/brain-mriimages-for-brain-tumor-detection
 
 
